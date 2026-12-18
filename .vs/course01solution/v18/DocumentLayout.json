@@ -1,0 +1,139 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Documents\\course01solution\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Documents\\course01solution\\course01\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:course01\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Documents\\course01solution\\course01\\Helper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:course01\\Helper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Documents\\course01solution\\course01\\CustomReportGenerator\\ProductFilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:course01\\CustomReportGenerator\\ProductFilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Documents\\course01solution\\course01\\CustomReportGenerator\\ProductTransformer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:course01\\CustomReportGenerator\\ProductTransformer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Documents\\course01solution\\course01\\CustomReportGenerator\\ReportPrinter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:course01\\CustomReportGenerator\\ReportPrinter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Documents\\course01solution\\course01\\SmartProductSearch\\ProductSearcher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:course01\\SmartProductSearch\\ProductSearcher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Documents\\course01solution\\course01\\Models\\Product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:course01\\Models\\Product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Helper.cs",
+              "DocumentMoniker": "D:\\Documents\\course01solution\\course01\\Helper.cs",
+              "RelativeDocumentMoniker": "course01\\Helper.cs",
+              "ToolTip": "D:\\Documents\\course01solution\\course01\\Helper.cs",
+              "RelativeToolTip": "course01\\Helper.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAqwC0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-18T16:24:22.901Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProductFilter.cs",
+              "DocumentMoniker": "D:\\Documents\\course01solution\\course01\\CustomReportGenerator\\ProductFilter.cs",
+              "RelativeDocumentMoniker": "course01\\CustomReportGenerator\\ProductFilter.cs",
+              "ToolTip": "D:\\Documents\\course01solution\\course01\\CustomReportGenerator\\ProductFilter.cs",
+              "RelativeToolTip": "course01\\CustomReportGenerator\\ProductFilter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-18T16:24:03.469Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ProductTransformer.cs",
+              "DocumentMoniker": "D:\\Documents\\course01solution\\course01\\CustomReportGenerator\\ProductTransformer.cs",
+              "RelativeDocumentMoniker": "course01\\CustomReportGenerator\\ProductTransformer.cs",
+              "ToolTip": "D:\\Documents\\course01solution\\course01\\CustomReportGenerator\\ProductTransformer.cs",
+              "RelativeToolTip": "course01\\CustomReportGenerator\\ProductTransformer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-18T16:23:50.353Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ReportPrinter.cs",
+              "DocumentMoniker": "D:\\Documents\\course01solution\\course01\\CustomReportGenerator\\ReportPrinter.cs",
+              "RelativeDocumentMoniker": "course01\\CustomReportGenerator\\ReportPrinter.cs",
+              "ToolTip": "D:\\Documents\\course01solution\\course01\\CustomReportGenerator\\ReportPrinter.cs",
+              "RelativeToolTip": "course01\\CustomReportGenerator\\ReportPrinter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-18T16:23:44.735Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ProductSearcher.cs",
+              "DocumentMoniker": "D:\\Documents\\course01solution\\course01\\SmartProductSearch\\ProductSearcher.cs",
+              "RelativeDocumentMoniker": "course01\\SmartProductSearch\\ProductSearcher.cs",
+              "ToolTip": "D:\\Documents\\course01solution\\course01\\SmartProductSearch\\ProductSearcher.cs",
+              "RelativeToolTip": "course01\\SmartProductSearch\\ProductSearcher.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-18T16:23:24.639Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Product.cs",
+              "DocumentMoniker": "D:\\Documents\\course01solution\\course01\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "course01\\Models\\Product.cs",
+              "ToolTip": "D:\\Documents\\course01solution\\course01\\Models\\Product.cs",
+              "RelativeToolTip": "course01\\Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-18T16:23:02.805Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Documents\\course01solution\\course01\\Program.cs",
+              "RelativeDocumentMoniker": "course01\\Program.cs",
+              "ToolTip": "D:\\Documents\\course01solution\\course01\\Program.cs",
+              "RelativeToolTip": "course01\\Program.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAqwCgAAABmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-10T17:44:45.689Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
